@@ -1,0 +1,20 @@
+[project]
+name = "leoslurmdash"
+version = "0.1.0"
+description = "A simple dashboard to monitor your SLURM Jobs on Leonardo"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=2.3.3",
+    "streamlit>=1.51.0",
+    "streamlit-autorefresh>=1.0.1",
+]
+
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["leodash*"]
+
+
+[project.scripts]
+app = "leodash.launch:launch"
