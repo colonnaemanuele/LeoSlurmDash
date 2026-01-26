@@ -26,7 +26,7 @@ Alternative: clone and run locally
 git clone https://github.com/pasqualedem/LeoSlurmDash.git
 cd LeoSlurmDash
 uv sync
-python main.py
+uv run main.py
 ```
 
 ## 🛠 Development
